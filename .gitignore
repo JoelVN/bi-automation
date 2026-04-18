@@ -1,0 +1,6 @@
+iso/
+vm/
+*.iso
+*.vdi
+*.vbox
+*.log
